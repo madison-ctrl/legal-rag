@@ -1,0 +1,141 @@
+{
+  "name": "Legal RAG Evaluation Set",
+  "description": "Evaluation queries for cannabis social equity legal document retrieval",
+  "queries": [
+    {
+      "query_id": "timeline_1",
+      "query": "When did Madison Shockley submit the Social Equity application to DCR?",
+      "relevant_doc_ids": ["shockley_declaration", "complaint"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["January", "2023"],
+      "case_id": "shockley",
+      "doc_type": null,
+      "difficulty": "easy",
+      "category": "timeline"
+    },
+    {
+      "query_id": "timeline_2",
+      "query": "What is the complete timeline of events in the Shockley case from application to lawsuit?",
+      "relevant_doc_ids": ["shockley_declaration", "complaint", "motion"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["application", "delay", "DCR"],
+      "case_id": "shockley",
+      "doc_type": null,
+      "difficulty": "hard",
+      "category": "timeline"
+    },
+    {
+      "query_id": "agency_1",
+      "query": "What role did the Department of Cannabis Regulation play in processing Social Equity applications?",
+      "relevant_doc_ids": ["dcr_report", "complaint", "deposition"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["DCR", "application", "processing"],
+      "case_id": null,
+      "doc_type": null,
+      "difficulty": "medium",
+      "category": "agency"
+    },
+    {
+      "query_id": "agency_2",
+      "query": "How were Cannabis Equity Grant funds distributed to Social Equity applicants?",
+      "relevant_doc_ids": ["ceg_report", "grant_agreement"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["CEG", "grant", "fund"],
+      "case_id": null,
+      "doc_type": null,
+      "difficulty": "medium",
+      "category": "agency"
+    },
+    {
+      "query_id": "legal_1",
+      "query": "What constitutional violations are alleged against the City of Los Angeles?",
+      "relevant_doc_ids": ["complaint", "motion"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["Equal Protection", "Due Process", "Constitution"],
+      "case_id": null,
+      "doc_type": "complaint",
+      "difficulty": "hard",
+      "category": "legal"
+    },
+    {
+      "query_id": "legal_2",
+      "query": "What evidence supports claims of disparate treatment of Social Equity applicants?",
+      "relevant_doc_ids": ["declaration", "exhibit", "deposition"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["delay", "treatment", "applicant"],
+      "case_id": null,
+      "doc_type": null,
+      "difficulty": "hard",
+      "category": "legal"
+    },
+    {
+      "query_id": "program_1",
+      "query": "What is the purpose of LA's Cannabis Social Equity Program?",
+      "relevant_doc_ids": ["program_document", "council_record"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["equity", "community", "license"],
+      "case_id": null,
+      "doc_type": null,
+      "difficulty": "easy",
+      "category": "program"
+    },
+    {
+      "query_id": "program_2",
+      "query": "What are the different rounds of Social Equity license applications?",
+      "relevant_doc_ids": ["dcr_report", "program_document"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["Round"],
+      "case_id": null,
+      "doc_type": null,
+      "difficulty": "easy",
+      "category": "program"
+    },
+    {
+      "query_id": "deposition_1",
+      "query": "What did DCR officials testify about regarding application processing delays?",
+      "relevant_doc_ids": ["deposition"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["delay", "processing"],
+      "case_id": null,
+      "doc_type": "deposition",
+      "difficulty": "medium",
+      "category": "deposition"
+    },
+    {
+      "query_id": "financial_1",
+      "query": "What financial damages did Social Equity applicants suffer due to licensing delays?",
+      "relevant_doc_ids": ["declaration", "complaint"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["loss", "cost", "harm"],
+      "case_id": null,
+      "doc_type": null,
+      "difficulty": "medium",
+      "category": "financial"
+    },
+    {
+      "query_id": "verification_1",
+      "query": "How does the Social Equity verification process work?",
+      "relevant_doc_ids": ["program_document", "dcr_report"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["verification", "eligibility"],
+      "case_id": null,
+      "doc_type": null,
+      "difficulty": "medium",
+      "category": "program"
+    },
+    {
+      "query_id": "enforcement_1",
+      "query": "What enforcement actions were taken against unlicensed operators while licenses were pending?",
+      "relevant_doc_ids": ["enforcement_report", "complaint"],
+      "relevant_chunk_ids": [],
+      "expected_answer_contains": ["enforcement", "unlicensed"],
+      "case_id": null,
+      "doc_type": null,
+      "difficulty": "hard",
+      "category": "enforcement"
+    }
+  ]
+}
+
+
+
